@@ -1,0 +1,40 @@
+
+:root{
+  --bg:#f8fbfd; --text:#17324d; --accent:#0f6d86; --accent2:#f2a65a; --card:#ffffff; --muted:#5a7184;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--text);line-height:1.5}
+header{position:sticky;top:0;background:#ffffffee;backdrop-filter:blur(6px);border-bottom:1px solid #d8e3ea;z-index:5}
+.nav{max-width:1100px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:12px 16px;gap:16px}
+.brand{font-weight:700;font-size:1.2rem}
+.brand span{color:var(--accent)}
+nav a{color:var(--text);text-decoration:none;margin:0 8px;font-size:.95rem}
+nav a:hover, nav a:focus{color:var(--accent);text-decoration:underline}
+.container{max-width:1100px;margin:auto;padding:24px 16px}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:center;padding:24px 0}
+.hero-card,.card,.notice{background:var(--card);border:1px solid #dce7ee;border-radius:16px;box-shadow:0 8px 20px rgba(23,50,77,.06)}
+.hero-copy{padding:28px}
+h1,h2,h3{margin:.2em 0 .5em}
+p{margin:.3em 0 1em}
+.btn{display:inline-block;padding:12px 18px;border-radius:999px;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;margin-right:10px}
+.btn.secondary{background:#fff;color:var(--accent);border:1px solid var(--accent)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{padding:18px}
+.card h3{margin-top:0}
+.badge{display:inline-block;background:#edf7fa;color:var(--accent);padding:4px 10px;border-radius:999px;font-size:.8rem;margin-bottom:10px}
+.image-box{min-height:280px;border-radius:16px;background:linear-gradient(135deg,#8ecae6,#219ebc 55%,#023047);display:flex;align-items:end;justify-content:start;padding:20px;color:white}
+.footer{margin-top:24px;background:#10283e;color:#fff}
+.footer .container{padding:20px 16px}
+.quick{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+ul.clean{padding-left:18px;margin-top:0}
+.task{border-left:4px solid var(--accent2);padding-left:12px;margin:10px 0}
+form{display:grid;gap:12px}
+input,select,textarea{width:100%;padding:12px;border-radius:10px;border:1px solid #c9d7e0}
+label{font-weight:600}
+small,.muted{color:var(--muted)}
+.notice{padding:16px;margin:18px 0}
+@media (max-width: 850px){
+ .hero,.quick,.grid{grid-template-columns:1fr}
+ nav{display:none}
+ .nav{justify-content:center}
+}
